@@ -31,9 +31,9 @@ params		|	用户提交的参数
 
 
 	测试环境地址:
-	http://	openapi.test.d2cmall.com/openapi
+	http://openapi.test.d2cmall.com/openapi
 	生产环境地址:
-	http://	openapi.d2cmall.com/openapi
+	https://openapi.d2cmall.com/openapi
 
 
 ​	
